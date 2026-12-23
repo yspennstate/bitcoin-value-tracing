@@ -1,0 +1,5 @@
+# flowtrace.py, trace_blocks.py, engine/chain_index.py, engine/srcmap.py, engine/srcblock.py and the tests use only
+# the standard library (Python 3.9 or later).
+# engine/store2.py, engine/origin_mix.py and engine/subsidy_audit.py also need numpy.
+# The C programs need a POSIX system, a C compiler and zlib.
+numpy
