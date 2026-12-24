@@ -169,3 +169,7 @@ Limits:
 ## Licence
 
 MIT, see `LICENSE`.
+
+## Data for the flow measurements
+
+The tables and programs of "How value moves through the Bitcoin ledger" are in [flows/](flows/).
