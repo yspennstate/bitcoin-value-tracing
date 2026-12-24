@@ -1,0 +1,5 @@
+__pycache__/
+flowsim
+*.tmp
+results/jobs.log
+results/merge.log

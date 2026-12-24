@@ -1,0 +1,303 @@
+{"out": "results/raw/decay_N10_k2_a1__s1.csv", "args": ["./flowsim", "mix", "N=10", "k=2", "a=1", "theta=0", "rules=prop", "tx=82", "points=20", "reps=25000", "seed=1001"], "seconds": 2.0}
+{"out": "results/raw/decay_N10_k2_a1__s2.csv", "args": ["./flowsim", "mix", "N=10", "k=2", "a=1", "theta=0", "rules=prop", "tx=82", "points=20", "reps=25000", "seed=1002"], "seconds": 2.0}
+{"out": "results/raw/decay_N10_k2_a1__s3.csv", "args": ["./flowsim", "mix", "N=10", "k=2", "a=1", "theta=0", "rules=prop", "tx=82", "points=20", "reps=25000", "seed=1003"], "seconds": 2.0}
+{"out": "results/raw/decay_N10_k2_a1__s4.csv", "args": ["./flowsim", "mix", "N=10", "k=2", "a=1", "theta=0", "rules=prop", "tx=82", "points=20", "reps=25000", "seed=1004"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k2_a1__s1.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=1", "theta=0", "rules=prop", "tx=1013", "points=20", "reps=10000", "seed=1001"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k2_a1__s2.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=1", "theta=0", "rules=prop", "tx=1013", "points=20", "reps=10000", "seed=1002"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k2_a1__s3.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=1", "theta=0", "rules=prop", "tx=1013", "points=20", "reps=10000", "seed=1003"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k2_a1__s4.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=1", "theta=0", "rules=prop", "tx=1013", "points=20", "reps=10000", "seed=1004"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k2_a0.3__s1.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=0.3", "theta=0", "rules=prop", "tx=1762", "points=20", "reps=10000", "seed=1001"], "seconds": 4.1}
+{"out": "results/raw/decay_N100_k2_a0.3__s2.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=0.3", "theta=0", "rules=prop", "tx=1762", "points=20", "reps=10000", "seed=1002"], "seconds": 4.0}
+{"out": "results/raw/decay_N100_k2_a0.3__s3.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=0.3", "theta=0", "rules=prop", "tx=1762", "points=20", "reps=10000", "seed=1003"], "seconds": 4.0}
+{"out": "results/raw/decay_N100_k2_a0.3__s4.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=0.3", "theta=0", "rules=prop", "tx=1762", "points=20", "reps=10000", "seed=1004"], "seconds": 4.0}
+{"out": "results/raw/decay_N100_k2_a4__s1.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=4", "theta=0", "rules=prop", "tx=764", "points=20", "reps=10000", "seed=1001"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k2_a4__s2.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=4", "theta=0", "rules=prop", "tx=764", "points=20", "reps=10000", "seed=1002"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k2_a4__s3.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=4", "theta=0", "rules=prop", "tx=764", "points=20", "reps=10000", "seed=1003"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k2_a4__s4.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=4", "theta=0", "rules=prop", "tx=764", "points=20", "reps=10000", "seed=1004"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k5_a1__s1.csv", "args": ["./flowsim", "mix", "N=100", "k=5", "a=1", "theta=0", "rules=prop", "tx=200", "points=20", "reps=10000", "seed=1001"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k5_a1__s2.csv", "args": ["./flowsim", "mix", "N=100", "k=5", "a=1", "theta=0", "rules=prop", "tx=200", "points=20", "reps=10000", "seed=1002"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k5_a1__s3.csv", "args": ["./flowsim", "mix", "N=100", "k=5", "a=1", "theta=0", "rules=prop", "tx=200", "points=20", "reps=10000", "seed=1003"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k5_a1__s4.csv", "args": ["./flowsim", "mix", "N=100", "k=5", "a=1", "theta=0", "rules=prop", "tx=200", "points=20", "reps=10000", "seed=1004"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k2_a0__s1.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=0", "theta=0", "rules=prop", "tx=681", "points=20", "reps=10000", "seed=1001"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k2_a0__s2.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=0", "theta=0", "rules=prop", "tx=681", "points=20", "reps=10000", "seed=1002"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k2_a0__s3.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=0", "theta=0", "rules=prop", "tx=681", "points=20", "reps=10000", "seed=1003"], "seconds": 2.0}
+{"out": "results/raw/decay_N100_k2_a0__s4.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=0", "theta=0", "rules=prop", "tx=681", "points=20", "reps=10000", "seed=1004"], "seconds": 2.0}
+{"out": "results/raw/decay_N1000_k3_a0.5__s1.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=500", "seed=1001"], "seconds": 2.0}
+{"out": "results/raw/decay_N1000_k3_a0.5__s2.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=500", "seed=1002"], "seconds": 2.0}
+{"out": "results/raw/decay_N1000_k3_a0.5__s3.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=500", "seed=1003"], "seconds": 2.0}
+{"out": "results/raw/decay_N1000_k3_a0.5__s4.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=500", "seed=1004"], "seconds": 2.0}
+{"out": "results/raw/rules_N100__s1.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=1", "theta=0.1", "tau=200", "reps=250", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 2.0}
+{"out": "results/raw/rules_N100__s2.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=1", "theta=0.1", "tau=200", "reps=250", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 2.0}
+{"out": "results/raw/rules_N100__s3.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=1", "theta=0.1", "tau=200", "reps=250", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 2.0}
+{"out": "results/raw/rules_N100__s4.csv", "args": ["./flowsim", "mix", "N=100", "k=2", "a=1", "theta=0.1", "tau=200", "reps=250", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 2.0}
+{"out": "results/raw/rules_N1000__s2.csv", "args": ["./flowsim", "mix", "N=1000", "k=2", "a=1", "theta=0.1", "tau=200", "reps=50", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 2.0}
+{"out": "results/raw/rules_N1000__s1.csv", "args": ["./flowsim", "mix", "N=1000", "k=2", "a=1", "theta=0.1", "tau=200", "reps=50", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 4.0}
+{"out": "results/raw/rules_N1000__s3.csv", "args": ["./flowsim", "mix", "N=1000", "k=2", "a=1", "theta=0.1", "tau=200", "reps=50", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 4.0}
+{"out": "results/raw/rules_N1000__s4.csv", "args": ["./flowsim", "mix", "N=1000", "k=2", "a=1", "theta=0.1", "tau=200", "reps=50", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 4.0}
+{"out": "results/raw/rules_N10000__s1.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=1", "theta=0.1", "tau=200", "reps=10", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 8.1}
+{"out": "results/raw/rules_N10000__s2.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=1", "theta=0.1", "tau=200", "reps=10", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 10.1}
+{"out": "results/raw/rules_N10000__s3.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=1", "theta=0.1", "tau=200", "reps=10", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 8.1}
+{"out": "results/raw/rules_N10000__s4.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=1", "theta=0.1", "tau=200", "reps=10", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 10.1}
+{"out": "results/raw/rules_N100000__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=200", "reps=3", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 80.5}
+{"out": "results/raw/rules_N100000__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=200", "reps=3", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 80.5}
+{"out": "results/raw/rules_N100000__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=200", "reps=3", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 80.6}
+{"out": "results/raw/rules_N100000__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=200", "reps=3", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 80.7}
+{"out": "results/raw/fifoc_k2_a0.3__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=0.3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1001"], "seconds": 38.3}
+{"out": "results/raw/fifoc_k2_a0.3__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=0.3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1002"], "seconds": 38.3}
+{"out": "results/raw/fifoc_k2_a0.3__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=0.3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1003"], "seconds": 38.3}
+{"out": "results/raw/fifoc_k2_a1__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1001"], "seconds": 38.2}
+{"out": "results/raw/fifoc_k2_a1__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1002"], "seconds": 36.2}
+{"out": "results/raw/fifoc_k2_a1__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1003"], "seconds": 36.2}
+{"out": "results/raw/rules_N1000000__s1.csv", "args": ["./flowsim", "mix", "N=1000000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 159.2}
+{"out": "results/raw/rules_N1000000__s2.csv", "args": ["./flowsim", "mix", "N=1000000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 165.3}
+{"out": "results/raw/fifoc_k2_a3__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1002"], "seconds": 32.3}
+{"out": "results/raw/fifoc_k2_a3__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1001"], "seconds": 36.3}
+{"out": "results/raw/fifoc_k2_a3__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1003"], "seconds": 34.3}
+{"out": "results/raw/fifoc_k3_a0.3__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=3", "a=0.3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1001"], "seconds": 40.3}
+{"out": "results/raw/fifoc_k3_a0.3__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=3", "a=0.3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1002"], "seconds": 38.2}
+{"out": "results/raw/fifoc_k3_a1__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=3", "a=1", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1001"], "seconds": 36.2}
+{"out": "results/raw/fifoc_k3_a0.3__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=3", "a=0.3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1003"], "seconds": 40.3}
+{"out": "results/raw/fifoc_k3_a1__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=3", "a=1", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1002"], "seconds": 38.3}
+{"out": "results/raw/rules_N1000000__s3.csv", "args": ["./flowsim", "mix", "N=1000000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 161.2}
+{"out": "results/raw/fifoc_k3_a1__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=3", "a=1", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1003"], "seconds": 40.3}
+{"out": "results/raw/fifoc_k3_a3__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=3", "a=3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1001"], "seconds": 42.4}
+{"out": "results/raw/fifoc_k3_a3__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=3", "a=3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1002"], "seconds": 40.3}
+{"out": "results/raw/fifoc_k3_a3__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=3", "a=3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1003"], "seconds": 38.3}
+{"out": "results/raw/fifoc_k5_a0.3__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=5", "a=0.3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1001"], "seconds": 42.3}
+{"out": "results/raw/fifoc_k5_a0.3__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=5", "a=0.3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1002"], "seconds": 42.3}
+{"out": "results/raw/fifoc_k5_a0.3__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=5", "a=0.3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1003"], "seconds": 40.3}
+{"out": "results/raw/fifoc_k5_a1__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=5", "a=1", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1001"], "seconds": 38.3}
+{"out": "results/raw/fifoc_k5_a1__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=5", "a=1", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1002"], "seconds": 38.4}
+{"out": "results/raw/fifoc_k5_a1__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=5", "a=1", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1003"], "seconds": 38.4}
+{"out": "results/raw/fifoc_k5_a3__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=5", "a=3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1001"], "seconds": 38.4}
+{"out": "results/raw/fifoc_k5_a3__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=5", "a=3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1002"], "seconds": 40.4}
+{"out": "results/raw/fifoc_k5_a3__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=5", "a=3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1003"], "seconds": 40.4}
+{"out": "results/raw/fifoc_k10_a0.3__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=10", "a=0.3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1001"], "seconds": 44.5}
+{"out": "results/raw/fifoc_k10_a0.3__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=10", "a=0.3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1002"], "seconds": 44.6}
+{"out": "results/raw/fifoc_k10_a0.3__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=10", "a=0.3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1003"], "seconds": 44.6}
+{"out": "results/raw/fifoc_k10_a1__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=10", "a=1", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1001"], "seconds": 42.5}
+{"out": "results/raw/fifoc_k10_a1__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=10", "a=1", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1002"], "seconds": 42.7}
+{"out": "results/raw/fifoc_k10_a1__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=10", "a=1", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1003"], "seconds": 44.7}
+{"out": "results/raw/fifoc_k10_a3__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=10", "a=3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1001"], "seconds": 44.5}
+{"out": "results/raw/fifoc_k10_a3__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=10", "a=3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1002"], "seconds": 42.5}
+{"out": "results/raw/fifoc_k10_a3__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=10", "a=3", "theta=0.5", "tau=300", "reps=1", "rules=fifo,prop", "seed=1003"], "seconds": 44.5}
+{"out": "results/raw/theta_0.001__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.001", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 6.0}
+{"out": "results/raw/theta_0.001__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.001", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 6.1}
+{"out": "results/raw/theta_0__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0", "tau=100", "reps=10", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 52.5}
+{"out": "results/raw/theta_0.001__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.001", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 8.2}
+{"out": "results/raw/theta_0.001__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.001", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 6.0}
+{"out": "results/raw/theta_0.01__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.01", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 6.1}
+{"out": "results/raw/theta_0.01__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.01", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 8.1}
+{"out": "results/raw/theta_0.01__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.01", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 8.1}
+{"out": "results/raw/theta_0__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0", "tau=100", "reps=10", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 50.6}
+{"out": "results/raw/theta_0__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0", "tau=100", "reps=10", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 56.7}
+{"out": "results/raw/theta_0.01__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.01", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 8.1}
+{"out": "results/raw/equal_k2__s1.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=0", "theta=0.1", "tau=100", "reps=5", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 2.0}
+{"out": "results/raw/equal_k2__s2.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=0", "theta=0.1", "tau=100", "reps=5", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 2.0}
+{"out": "results/raw/equal_k2__s3.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=0", "theta=0.1", "tau=100", "reps=5", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 2.0}
+{"out": "results/raw/equal_k2__s4.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=0", "theta=0.1", "tau=100", "reps=5", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 2.0}
+{"out": "results/raw/theta_0__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0", "tau=100", "reps=10", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 50.7}
+{"out": "results/raw/theta_0.5__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.5", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 16.2}
+{"out": "results/raw/theta_0.5__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.5", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 16.2}
+{"out": "results/raw/equal_k5__s1.csv", "args": ["./flowsim", "mix", "N=10000", "k=5", "a=0", "theta=0.1", "tau=100", "reps=5", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 2.1}
+{"out": "results/raw/equal_k5__s2.csv", "args": ["./flowsim", "mix", "N=10000", "k=5", "a=0", "theta=0.1", "tau=100", "reps=5", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 2.1}
+{"out": "results/raw/equal_k5__s3.csv", "args": ["./flowsim", "mix", "N=10000", "k=5", "a=0", "theta=0.1", "tau=100", "reps=5", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 2.1}
+{"out": "results/raw/equal_k5__s4.csv", "args": ["./flowsim", "mix", "N=10000", "k=5", "a=0", "theta=0.1", "tau=100", "reps=5", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 2.0}
+{"out": "results/raw/theta_0.5__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.5", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 16.4}
+{"out": "results/raw/theta_0.5__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.5", "tau=100", "reps=1", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 14.4}
+{"out": "results/raw/pool_P2_pi0.1__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=2", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 12.1}
+{"out": "results/raw/pool_P2_pi0.1__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=2", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 10.1}
+{"out": "results/raw/pool_P2_pi0.1__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=2", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 12.2}
+{"out": "results/raw/pool_P2_pi0.1__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=2", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 12.1}
+{"out": "results/raw/pool_P2_pi0.5__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=2", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 10.1}
+{"out": "results/raw/pool_P2_pi0.5__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=2", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 10.1}
+{"out": "results/raw/pool_P2_pi0.5__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=2", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 10.1}
+{"out": "results/raw/pool_P2_pi0.5__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=2", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 10.1}
+{"out": "results/raw/pool_P10_pi0.1__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 10.2}
+{"out": "results/raw/pool_P10_pi0.1__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 12.2}
+{"out": "results/raw/pool_P10_pi0.1__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 12.2}
+{"out": "results/raw/pool_P10_pi0.1__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 12.2}
+{"out": "results/raw/pool_P10_pi0.5__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 10.3}
+{"out": "results/raw/pool_P10_pi0.5__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 10.3}
+{"out": "results/raw/pool_P10_pi0.5__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 10.3}
+{"out": "results/raw/pool_P10_pi0.5__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 10.2}
+{"out": "results/raw/pool_P100_pi0.1__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=100", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 12.3}
+{"out": "results/raw/pool_P100_pi0.1__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=100", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 12.2}
+{"out": "results/raw/pool_P100_pi0.1__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=100", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 10.3}
+{"out": "results/raw/pool_P100_pi0.1__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=100", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 10.3}
+{"out": "results/raw/pool_P100_pi0.5__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=100", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 10.2}
+{"out": "results/raw/pool_P100_pi0.5__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=100", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 10.3}
+{"out": "results/raw/pool_P100_pi0.5__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=100", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 10.2}
+{"out": "results/raw/pool_P100_pi0.5__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=100", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 12.2}
+{"out": "results/raw/pool_P1000_pi0.1__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=1000", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 12.3}
+{"out": "results/raw/pool_P1000_pi0.1__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=1000", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 12.2}
+{"out": "results/raw/pool_P1000_pi0.1__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=1000", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 12.2}
+{"out": "results/raw/pool_P1000_pi0.1__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=1000", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 12.2}
+{"out": "results/raw/pool_P1000_pi0.5__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=1000", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 10.1}
+{"out": "results/raw/pool_P1000_pi0.5__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=1000", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 10.2}
+{"out": "results/raw/pool_P1000_pi0.5__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=1000", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 10.1}
+{"out": "results/raw/pool_P1000_pi0.5__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=1000", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 10.1}
+{"out": "results/raw/pool_P10000_pi0.1__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10000", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 12.2}
+{"out": "results/raw/pool_P10000_pi0.1__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10000", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 12.2}
+{"out": "results/raw/pool_P10000_pi0.1__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10000", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 12.2}
+{"out": "results/raw/pool_P10000_pi0.1__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10000", "pi=0.1", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 12.2}
+{"out": "results/raw/pool_P10000_pi0.5__s1.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10000", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1001"], "seconds": 12.2}
+{"out": "results/raw/pool_P10000_pi0.5__s2.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10000", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1002"], "seconds": 12.2}
+{"out": "results/raw/pool_P10000_pi0.5__s3.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10000", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1003"], "seconds": 12.2}
+{"out": "results/raw/pool_P10000_pi0.5__s4.csv", "args": ["./flowsim", "mix", "N=100000", "k=2", "a=1", "theta=0.1", "tau=100", "reps=1", "pool=10000", "pi=0.5", "rules=fifo,large,tiho,prop,poison", "seed=1004"], "seconds": 12.3}
+{"out": "results/raw/rot_N500__s1.csv", "args": ["./flowsim", "rot", "N=500", "k=3", "a=0.5", "theta=0.1", "tx=2000", "M=10000", "seed=1001"], "seconds": 18.1}
+{"out": "results/raw/rot_N500__s2.csv", "args": ["./flowsim", "rot", "N=500", "k=3", "a=0.5", "theta=0.1", "tx=2000", "M=10000", "seed=1002"], "seconds": 18.1}
+{"out": "results/raw/rot_N500__s3.csv", "args": ["./flowsim", "rot", "N=500", "k=3", "a=0.5", "theta=0.1", "tx=2000", "M=10000", "seed=1003"], "seconds": 18.1}
+{"out": "results/raw/rot_N500__s4.csv", "args": ["./flowsim", "rot", "N=500", "k=3", "a=0.5", "theta=0.1", "tx=2000", "M=10000", "seed=1004"], "seconds": 16.1}
+{"out": "results/raw/acct_N1000_s0_b1__s2.csv", "args": ["./flowsim", "acct", "N=1000", "s=0", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1002"], "seconds": 14.1}
+{"out": "results/raw/acct_N1000_s0_b1__s1.csv", "args": ["./flowsim", "acct", "N=1000", "s=0", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1001"], "seconds": 16.1}
+{"out": "results/raw/acct_N1000_s0_b1__s3.csv", "args": ["./flowsim", "acct", "N=1000", "s=0", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1003"], "seconds": 14.1}
+{"out": "results/raw/rot_N50__s2.csv", "args": ["./flowsim", "rot", "N=50", "k=2", "a=1", "theta=0.2", "tx=200", "M=1000000", "seed=1002"], "seconds": 74.8}
+{"out": "results/raw/acct_N1000_s0_b1__s4.csv", "args": ["./flowsim", "acct", "N=1000", "s=0", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1004"], "seconds": 14.1}
+{"out": "results/raw/rot_N50__s1.csv", "args": ["./flowsim", "rot", "N=50", "k=2", "a=1", "theta=0.2", "tx=200", "M=1000000", "seed=1001"], "seconds": 78.8}
+{"out": "results/raw/acct_N1000_s0_b4__s1.csv", "args": ["./flowsim", "acct", "N=1000", "s=0", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1001"], "seconds": 6.1}
+{"out": "results/raw/rot_N50__s3.csv", "args": ["./flowsim", "rot", "N=50", "k=2", "a=1", "theta=0.2", "tx=200", "M=1000000", "seed=1003"], "seconds": 76.8}
+{"out": "results/raw/acct_N1000_s0_b4__s2.csv", "args": ["./flowsim", "acct", "N=1000", "s=0", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1002"], "seconds": 6.2}
+{"out": "results/raw/acct_N1000_s0_b4__s3.csv", "args": ["./flowsim", "acct", "N=1000", "s=0", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1003"], "seconds": 6.2}
+{"out": "results/raw/acct_N1000_s0_b4__s4.csv", "args": ["./flowsim", "acct", "N=1000", "s=0", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1004"], "seconds": 8.1}
+{"out": "results/raw/rot_N50__s4.csv", "args": ["./flowsim", "rot", "N=50", "k=2", "a=1", "theta=0.2", "tx=200", "M=1000000", "seed=1004"], "seconds": 82.9}
+{"out": "results/raw/acct_N1000_s0.8_b4__s1.csv", "args": ["./flowsim", "acct", "N=1000", "s=0.8", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1001"], "seconds": 6.0}
+{"out": "results/raw/acct_N1000_s0.8_b1__s1.csv", "args": ["./flowsim", "acct", "N=1000", "s=0.8", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1001"], "seconds": 14.1}
+{"out": "results/raw/acct_N1000_s0.8_b1__s2.csv", "args": ["./flowsim", "acct", "N=1000", "s=0.8", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1002"], "seconds": 14.2}
+{"out": "results/raw/acct_N1000_s0.8_b1__s3.csv", "args": ["./flowsim", "acct", "N=1000", "s=0.8", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1003"], "seconds": 14.2}
+{"out": "results/raw/acct_N1000_s0.8_b1__s4.csv", "args": ["./flowsim", "acct", "N=1000", "s=0.8", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1004"], "seconds": 14.1}
+{"out": "results/raw/acct_N1000_s0.8_b4__s2.csv", "args": ["./flowsim", "acct", "N=1000", "s=0.8", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1002"], "seconds": 8.1}
+{"out": "results/raw/acct_N1000_s0.8_b4__s3.csv", "args": ["./flowsim", "acct", "N=1000", "s=0.8", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1003"], "seconds": 8.3}
+{"out": "results/raw/acct_N1000_s0.8_b4__s4.csv", "args": ["./flowsim", "acct", "N=1000", "s=0.8", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1004"], "seconds": 10.3}
+{"out": "results/raw/acct_N1000_s1.2_b4__s1.csv", "args": ["./flowsim", "acct", "N=1000", "s=1.2", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1001"], "seconds": 8.1}
+{"out": "results/raw/acct_N1000_s1.2_b1__s2.csv", "args": ["./flowsim", "acct", "N=1000", "s=1.2", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1002"], "seconds": 14.3}
+{"out": "results/raw/acct_N1000_s1.2_b1__s1.csv", "args": ["./flowsim", "acct", "N=1000", "s=1.2", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1001"], "seconds": 16.3}
+{"out": "results/raw/acct_N1000_s1.2_b1__s3.csv", "args": ["./flowsim", "acct", "N=1000", "s=1.2", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1003"], "seconds": 16.3}
+{"out": "results/raw/acct_N1000_s1.2_b1__s4.csv", "args": ["./flowsim", "acct", "N=1000", "s=1.2", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1004"], "seconds": 16.3}
+{"out": "results/raw/acct_N1000_s1.2_b4__s2.csv", "args": ["./flowsim", "acct", "N=1000", "s=1.2", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1002"], "seconds": 8.1}
+{"out": "results/raw/acct_N1000_s1.2_b4__s3.csv", "args": ["./flowsim", "acct", "N=1000", "s=1.2", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1003"], "seconds": 8.2}
+{"out": "results/raw/acct_N1000_s1.2_b4__s4.csv", "args": ["./flowsim", "acct", "N=1000", "s=1.2", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=25", "seed=1004"], "seconds": 8.2}
+{"out": "results/raw/acct_N10000_s0_b4__s1.csv", "args": ["./flowsim", "acct", "N=10000", "s=0", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1001"], "seconds": 24.3}
+{"out": "results/raw/acct_N10000_s0_b4__s2.csv", "args": ["./flowsim", "acct", "N=10000", "s=0", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1002"], "seconds": 24.3}
+{"out": "results/raw/acct_N10000_s0_b1__s1.csv", "args": ["./flowsim", "acct", "N=10000", "s=0", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1001"], "seconds": 46.6}
+{"out": "results/raw/acct_N10000_s0_b1__s2.csv", "args": ["./flowsim", "acct", "N=10000", "s=0", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1002"], "seconds": 46.5}
+{"out": "results/raw/acct_N10000_s0_b1__s3.csv", "args": ["./flowsim", "acct", "N=10000", "s=0", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1003"], "seconds": 46.5}
+{"out": "results/raw/acct_N10000_s0_b1__s4.csv", "args": ["./flowsim", "acct", "N=10000", "s=0", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1004"], "seconds": 46.5}
+{"out": "results/raw/acct_N10000_s0_b4__s3.csv", "args": ["./flowsim", "acct", "N=10000", "s=0", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1003"], "seconds": 28.3}
+{"out": "results/raw/acct_N10000_s0_b4__s4.csv", "args": ["./flowsim", "acct", "N=10000", "s=0", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1004"], "seconds": 28.3}
+{"out": "results/raw/acct_N10000_s0.8_b4__s1.csv", "args": ["./flowsim", "acct", "N=10000", "s=0.8", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1001"], "seconds": 24.2}
+{"out": "results/raw/acct_N10000_s0.8_b4__s2.csv", "args": ["./flowsim", "acct", "N=10000", "s=0.8", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1002"], "seconds": 24.1}
+{"out": "results/raw/acct_N10000_s0.8_b1__s1.csv", "args": ["./flowsim", "acct", "N=10000", "s=0.8", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1001"], "seconds": 40.3}
+{"out": "results/raw/acct_N10000_s0.8_b1__s4.csv", "args": ["./flowsim", "acct", "N=10000", "s=0.8", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1004"], "seconds": 40.3}
+{"out": "results/raw/acct_N10000_s0.8_b1__s3.csv", "args": ["./flowsim", "acct", "N=10000", "s=0.8", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1003"], "seconds": 42.3}
+{"out": "results/raw/acct_N10000_s0.8_b1__s2.csv", "args": ["./flowsim", "acct", "N=10000", "s=0.8", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1002"], "seconds": 44.4}
+{"out": "results/raw/acct_N10000_s0.8_b4__s3.csv", "args": ["./flowsim", "acct", "N=10000", "s=0.8", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1003"], "seconds": 24.2}
+{"out": "results/raw/acct_N10000_s0.8_b4__s4.csv", "args": ["./flowsim", "acct", "N=10000", "s=0.8", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1004"], "seconds": 24.2}
+{"out": "results/raw/acct_N10000_s1.2_b1__s1.csv", "args": ["./flowsim", "acct", "N=10000", "s=1.2", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1001"], "seconds": 36.3}
+{"out": "results/raw/acct_N10000_s1.2_b1__s2.csv", "args": ["./flowsim", "acct", "N=10000", "s=1.2", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1002"], "seconds": 36.3}
+{"out": "results/raw/acct_N10000_s1.2_b1__s3.csv", "args": ["./flowsim", "acct", "N=10000", "s=1.2", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1003"], "seconds": 40.4}
+{"out": "results/raw/acct_N10000_s1.2_b1__s4.csv", "args": ["./flowsim", "acct", "N=10000", "s=1.2", "b=1", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1004"], "seconds": 38.4}
+{"out": "results/raw/acct_N10000_s1.2_b4__s1.csv", "args": ["./flowsim", "acct", "N=10000", "s=1.2", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1001"], "seconds": 24.2}
+{"out": "results/raw/acct_N10000_s1.2_b4__s2.csv", "args": ["./flowsim", "acct", "N=10000", "s=1.2", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1002"], "seconds": 26.3}
+{"out": "results/raw/acct_N10000_s1.2_b4__s3.csv", "args": ["./flowsim", "acct", "N=10000", "s=1.2", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1003"], "seconds": 24.3}
+{"out": "results/raw/acct_N10000_s1.2_b4__s4.csv", "args": ["./flowsim", "acct", "N=10000", "s=1.2", "b=4", "theta=0.1", "tau=200", "burn=30", "reps=5", "seed=1004"], "seconds": 24.3}
+{"out": "results/raw/acct_N100000_s0_b1__s1.csv", "args": ["./flowsim", "acct", "N=100000", "s=0", "b=1", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1001"], "seconds": 36.5}
+{"out": "results/raw/acct_N100000_s0_b1__s2.csv", "args": ["./flowsim", "acct", "N=100000", "s=0", "b=1", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1002"], "seconds": 36.4}
+{"out": "results/raw/acct_N100000_s0_b1__s3.csv", "args": ["./flowsim", "acct", "N=100000", "s=0", "b=1", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1003"], "seconds": 38.5}
+{"out": "results/raw/acct_N100000_s0_b1__s4.csv", "args": ["./flowsim", "acct", "N=100000", "s=0", "b=1", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1004"], "seconds": 38.4}
+{"out": "results/raw/acct_N100000_s0_b4__s1.csv", "args": ["./flowsim", "acct", "N=100000", "s=0", "b=4", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1001"], "seconds": 26.3}
+{"out": "results/raw/acct_N100000_s0_b4__s2.csv", "args": ["./flowsim", "acct", "N=100000", "s=0", "b=4", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1002"], "seconds": 26.2}
+{"out": "results/raw/acct_N100000_s0_b4__s3.csv", "args": ["./flowsim", "acct", "N=100000", "s=0", "b=4", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1003"], "seconds": 26.2}
+{"out": "results/raw/acct_N100000_s0_b4__s4.csv", "args": ["./flowsim", "acct", "N=100000", "s=0", "b=4", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1004"], "seconds": 28.2}
+{"out": "results/raw/acct_N100000_s0.8_b1__s1.csv", "args": ["./flowsim", "acct", "N=100000", "s=0.8", "b=1", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1001"], "seconds": 38.3}
+{"out": "results/raw/acct_N100000_s0.8_b1__s2.csv", "args": ["./flowsim", "acct", "N=100000", "s=0.8", "b=1", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1002"], "seconds": 38.3}
+{"out": "results/raw/acct_N100000_s0.8_b1__s4.csv", "args": ["./flowsim", "acct", "N=100000", "s=0.8", "b=1", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1004"], "seconds": 38.3}
+{"out": "results/raw/acct_N100000_s0.8_b1__s3.csv", "args": ["./flowsim", "acct", "N=100000", "s=0.8", "b=1", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1003"], "seconds": 40.3}
+{"out": "results/raw/acct_N100000_s0.8_b4__s1.csv", "args": ["./flowsim", "acct", "N=100000", "s=0.8", "b=4", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1001"], "seconds": 30.2}
+{"out": "results/raw/acct_N100000_s0.8_b4__s2.csv", "args": ["./flowsim", "acct", "N=100000", "s=0.8", "b=4", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1002"], "seconds": 32.2}
+{"out": "results/raw/acct_N100000_s0.8_b4__s3.csv", "args": ["./flowsim", "acct", "N=100000", "s=0.8", "b=4", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1003"], "seconds": 26.2}
+{"out": "results/raw/acct_N100000_s0.8_b4__s4.csv", "args": ["./flowsim", "acct", "N=100000", "s=0.8", "b=4", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1004"], "seconds": 30.2}
+{"out": "results/raw/acct_N100000_s1.2_b1__s2.csv", "args": ["./flowsim", "acct", "N=100000", "s=1.2", "b=1", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1002"], "seconds": 40.3}
+{"out": "results/raw/acct_N100000_s1.2_b1__s1.csv", "args": ["./flowsim", "acct", "N=100000", "s=1.2", "b=1", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1001"], "seconds": 44.3}
+{"out": "results/raw/acct_N100000_s1.2_b1__s3.csv", "args": ["./flowsim", "acct", "N=100000", "s=1.2", "b=1", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1003"], "seconds": 40.3}
+{"out": "results/raw/acct_N100000_s1.2_b4__s1.csv", "args": ["./flowsim", "acct", "N=100000", "s=1.2", "b=4", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1001"], "seconds": 30.2}
+{"out": "results/raw/acct_N100000_s1.2_b4__s2.csv", "args": ["./flowsim", "acct", "N=100000", "s=1.2", "b=4", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1002"], "seconds": 28.3}
+{"out": "results/raw/acct_N100000_s1.2_b1__s4.csv", "args": ["./flowsim", "acct", "N=100000", "s=1.2", "b=1", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1004"], "seconds": 46.5}
+{"out": "results/raw/acct_N100000_s1.2_b4__s3.csv", "args": ["./flowsim", "acct", "N=100000", "s=1.2", "b=4", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1003"], "seconds": 30.5}
+{"out": "results/raw/acct_N100000_s1.2_b4__s4.csv", "args": ["./flowsim", "acct", "N=100000", "s=1.2", "b=4", "theta=0.1", "tau=100", "burn=30", "reps=1", "seed=1004"], "seconds": 28.5}
+{"out": "results/raw/acct_N1000000_s0.8_b1__s2.csv", "args": ["./flowsim", "acct", "N=1000000", "s=0.8", "b=1", "theta=0.1", "tau=50", "burn=30", "reps=1", "rules=fifo,lifo,prop,poison", "seed=1002"], "seconds": 95.6}
+{"out": "results/raw/acct_N1000000_s0.8_b1__s1.csv", "args": ["./flowsim", "acct", "N=1000000", "s=0.8", "b=1", "theta=0.1", "tau=50", "burn=30", "reps=1", "rules=fifo,lifo,prop,poison", "seed=1001"], "seconds": 99.6}
+{"out": "results/raw/acctone_N10000_s0__s1.csv", "args": ["./flowsim", "acct", "N=10000", "s=0", "b=1", "theta=0", "tau=200", "burn=30", "reps=25", "seed=1001"], "seconds": 170.1}
+{"out": "results/raw/acctone_N10000_s0__s2.csv", "args": ["./flowsim", "acct", "N=10000", "s=0", "b=1", "theta=0", "tau=200", "burn=30", "reps=25", "seed=1002"], "seconds": 170.0}
+{"out": "results/raw/acctone_N10000_s0__s3.csv", "args": ["./flowsim", "acct", "N=10000", "s=0", "b=1", "theta=0", "tau=200", "burn=30", "reps=25", "seed=1003"], "seconds": 173.9}
+{"out": "results/raw/acctone_N10000_s0__s4.csv", "args": ["./flowsim", "acct", "N=10000", "s=0", "b=1", "theta=0", "tau=200", "burn=30", "reps=25", "seed=1004"], "seconds": 177.9}
+{"out": "results/raw/source_b0.5__s1.csv", "args": ["./flowsim", "source", "b=0.5", "T=1", "steps=10000", "reps=5000", "seed=1001"], "seconds": 6.1}
+{"out": "results/raw/source_b0.5__s2.csv", "args": ["./flowsim", "source", "b=0.5", "T=1", "steps=10000", "reps=5000", "seed=1002"], "seconds": 6.1}
+{"out": "results/raw/source_b0.5__s3.csv", "args": ["./flowsim", "source", "b=0.5", "T=1", "steps=10000", "reps=5000", "seed=1003"], "seconds": 6.0}
+{"out": "results/raw/source_b0.5__s4.csv", "args": ["./flowsim", "source", "b=0.5", "T=1", "steps=10000", "reps=5000", "seed=1004"], "seconds": 6.2}
+{"out": "results/raw/source_b1__s1.csv", "args": ["./flowsim", "source", "b=1", "T=1", "steps=10000", "reps=5000", "seed=1001"], "seconds": 8.2}
+{"out": "results/raw/source_b1__s2.csv", "args": ["./flowsim", "source", "b=1", "T=1", "steps=10000", "reps=5000", "seed=1002"], "seconds": 6.0}
+{"out": "results/raw/source_b1__s3.csv", "args": ["./flowsim", "source", "b=1", "T=1", "steps=10000", "reps=5000", "seed=1003"], "seconds": 8.1}
+{"out": "results/raw/source_b1__s4.csv", "args": ["./flowsim", "source", "b=1", "T=1", "steps=10000", "reps=5000", "seed=1004"], "seconds": 8.1}
+{"out": "results/raw/source_b1.5__s1.csv", "args": ["./flowsim", "source", "b=1.5", "T=1", "steps=10000", "reps=5000", "seed=1001"], "seconds": 8.1}
+{"out": "results/raw/source_b1.5__s2.csv", "args": ["./flowsim", "source", "b=1.5", "T=1", "steps=10000", "reps=5000", "seed=1002"], "seconds": 10.1}
+{"out": "results/raw/source_b1.5__s3.csv", "args": ["./flowsim", "source", "b=1.5", "T=1", "steps=10000", "reps=5000", "seed=1003"], "seconds": 8.1}
+{"out": "results/raw/source_b1.5__s4.csv", "args": ["./flowsim", "source", "b=1.5", "T=1", "steps=10000", "reps=5000", "seed=1004"], "seconds": 8.1}
+{"out": "results/raw/source_long_b1__s1.csv", "args": ["./flowsim", "source", "b=1", "T=1", "steps=100000", "reps=1000", "seed=1001"], "seconds": 12.4}
+{"out": "results/raw/source_long_b1__s2.csv", "args": ["./flowsim", "source", "b=1", "T=1", "steps=100000", "reps=1000", "seed=1002"], "seconds": 12.4}
+{"out": "results/raw/acctone_N10000_s0.8__s1.csv", "args": ["./flowsim", "acct", "N=10000", "s=0.8", "b=1", "theta=0", "tau=200", "burn=30", "reps=25", "seed=1001"], "seconds": 170.0}
+{"out": "results/raw/source_long_b1__s3.csv", "args": ["./flowsim", "source", "b=1", "T=1", "steps=100000", "reps=1000", "seed=1003"], "seconds": 12.1}
+{"out": "results/raw/acctone_N10000_s0.8__s2.csv", "args": ["./flowsim", "acct", "N=10000", "s=0.8", "b=1", "theta=0", "tau=200", "burn=30", "reps=25", "seed=1002"], "seconds": 170.0}
+{"out": "results/raw/source_long_b1__s4.csv", "args": ["./flowsim", "source", "b=1", "T=1", "steps=100000", "reps=1000", "seed=1004"], "seconds": 12.1}
+{"out": "results/raw/source_T5_b1__s1.csv", "args": ["./flowsim", "source", "b=1", "T=5", "steps=10000", "reps=2000", "seed=1001"], "seconds": 4.0}
+{"out": "results/raw/source_T5_b1__s2.csv", "args": ["./flowsim", "source", "b=1", "T=5", "steps=10000", "reps=2000", "seed=1002"], "seconds": 4.0}
+{"out": "results/raw/source_T5_b1__s3.csv", "args": ["./flowsim", "source", "b=1", "T=5", "steps=10000", "reps=2000", "seed=1003"], "seconds": 4.1}
+{"out": "results/raw/source_T5_b1__s4.csv", "args": ["./flowsim", "source", "b=1", "T=5", "steps=10000", "reps=2000", "seed=1004"], "seconds": 4.0}
+{"out": "results/raw/acctone_N10000_s0.8__s4.csv", "args": ["./flowsim", "acct", "N=10000", "s=0.8", "b=1", "theta=0", "tau=200", "burn=30", "reps=25", "seed=1004"], "seconds": 154.0}
+{"out": "results/raw/acctone_N10000_s0.8__s3.csv", "args": ["./flowsim", "acct", "N=10000", "s=0.8", "b=1", "theta=0", "tau=200", "burn=30", "reps=25", "seed=1003"], "seconds": 160.1}
+{"out": "results/raw/decaycheck_N1000_k3_a0.5__s1.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=2000", "seed=2001"], "seconds": 4.2}
+{"out": "results/raw/decaycheck_N1000_k3_a0.5__s2.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=2000", "seed=2002"], "seconds": 4.2}
+{"out": "results/raw/decaycheck_N1000_k3_a0.5__s3.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=2000", "seed=2003"], "seconds": 4.2}
+{"out": "results/raw/decaycheck_N1000_k3_a0.5__s4.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=2000", "seed=2004"], "seconds": 4.2}
+{"out": "results/raw/decaycheck_N1000_k3_a0.5__s5.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=2000", "seed=2005"], "seconds": 4.2}
+{"out": "results/raw/decaycheck_N1000_k3_a0.5__s6.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=2000", "seed=2006"], "seconds": 4.2}
+{"out": "results/raw/decaycheck_N1000_k3_a0.5__s7.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=2000", "seed=2007"], "seconds": 6.4}
+{"out": "results/raw/decaycheck_N1000_k3_a0.5__s8.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=2000", "seed=2008"], "seconds": 6.4}
+{"out": "results/raw/decaycheck_N1000_k3_a0.5__s9.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=2000", "seed=2009"], "seconds": 6.4}
+{"out": "results/raw/decaycheck_N1000_k3_a0.5__s10.csv", "args": ["./flowsim", "mix", "N=1000", "k=3", "a=0.5", "theta=0", "rules=prop", "tx=5736", "points=20", "reps=2000", "seed=2010"], "seconds": 6.4}
+{"out": "results/raw/fifolong_k2_a0.3__s1.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1001"], "seconds": 78.8}
+{"out": "results/raw/fifolong_k2_a0.3__s2.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1002"], "seconds": 78.4}
+{"out": "results/raw/fifolong_k2_a0.3__s3.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1003"], "seconds": 78.4}
+{"out": "results/raw/fifolong_k2_a0.3__s4.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1004"], "seconds": 78.4}
+{"out": "results/raw/fifolong_k2_a1__s1.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1001"], "seconds": 78.4}
+{"out": "results/raw/fifolong_k2_a1__s2.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1002"], "seconds": 78.4}
+{"out": "results/raw/fifolong_k2_a1__s3.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1003"], "seconds": 86.5}
+{"out": "results/raw/fifolong_k2_a1__s4.csv", "args": ["./flowsim", "mix", "N=10000", "k=2", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1004"], "seconds": 82.4}
+{"out": "results/raw/fifolong_k3_a0.3__s1.csv", "args": ["./flowsim", "mix", "N=10000", "k=3", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1001"], "seconds": 98.5}
+{"out": "results/raw/fifolong_k3_a0.3__s3.csv", "args": ["./flowsim", "mix", "N=10000", "k=3", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1003"], "seconds": 100.6}
+{"out": "results/raw/fifolong_k3_a0.3__s4.csv", "args": ["./flowsim", "mix", "N=10000", "k=3", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1004"], "seconds": 100.6}
+{"out": "results/raw/fifolong_k3_a0.3__s2.csv", "args": ["./flowsim", "mix", "N=10000", "k=3", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1002"], "seconds": 102.6}
+{"out": "results/raw/fifolong_k3_a1__s1.csv", "args": ["./flowsim", "mix", "N=10000", "k=3", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1001"], "seconds": 100.6}
+{"out": "results/raw/fifolong_k3_a1__s2.csv", "args": ["./flowsim", "mix", "N=10000", "k=3", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1002"], "seconds": 100.6}
+{"out": "results/raw/fifolong_k3_a1__s3.csv", "args": ["./flowsim", "mix", "N=10000", "k=3", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1003"], "seconds": 102.6}
+{"out": "results/raw/fifolong_k3_a1__s4.csv", "args": ["./flowsim", "mix", "N=10000", "k=3", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1004"], "seconds": 102.6}
+{"out": "results/raw/fifolong_k5_a0.3__s1.csv", "args": ["./flowsim", "mix", "N=10000", "k=5", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1001"], "seconds": 116.6}
+{"out": "results/raw/fifolong_k5_a0.3__s2.csv", "args": ["./flowsim", "mix", "N=10000", "k=5", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1002"], "seconds": 116.6}
+{"out": "results/raw/fifolong_k5_a0.3__s3.csv", "args": ["./flowsim", "mix", "N=10000", "k=5", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1003"], "seconds": 114.6}
+{"out": "results/raw/fifolong_k5_a0.3__s4.csv", "args": ["./flowsim", "mix", "N=10000", "k=5", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1004"], "seconds": 114.6}
+{"out": "results/raw/fifolong_k5_a1__s1.csv", "args": ["./flowsim", "mix", "N=10000", "k=5", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1001"], "seconds": 114.6}
+{"out": "results/raw/fifolong_k5_a1__s2.csv", "args": ["./flowsim", "mix", "N=10000", "k=5", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1002"], "seconds": 114.6}
+{"out": "results/raw/fifolong_k5_a1__s3.csv", "args": ["./flowsim", "mix", "N=10000", "k=5", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1003"], "seconds": 114.6}
+{"out": "results/raw/fifolong_k5_a1__s4.csv", "args": ["./flowsim", "mix", "N=10000", "k=5", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1004"], "seconds": 116.6}
+{"out": "results/raw/fifolong_k10_a0.3__s1.csv", "args": ["./flowsim", "mix", "N=10000", "k=10", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1001"], "seconds": 122.7}
+{"out": "results/raw/fifolong_k10_a0.3__s2.csv", "args": ["./flowsim", "mix", "N=10000", "k=10", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1002"], "seconds": 124.7}
+{"out": "results/raw/fifolong_k10_a0.3__s3.csv", "args": ["./flowsim", "mix", "N=10000", "k=10", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1003"], "seconds": 124.7}
+{"out": "results/raw/fifolong_k10_a0.3__s4.csv", "args": ["./flowsim", "mix", "N=10000", "k=10", "a=0.3", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1004"], "seconds": 124.7}
+{"out": "results/raw/sourcefine_b0.5__s1.csv", "args": ["./flowsim", "source", "b=0.5", "T=1", "steps=1000", "reps=10000", "unit=1e+16", "seed=1001"], "seconds": 2.0}
+{"out": "results/raw/sourcefine_b0.5__s2.csv", "args": ["./flowsim", "source", "b=0.5", "T=1", "steps=1000", "reps=10000", "unit=1e+16", "seed=1002"], "seconds": 2.0}
+{"out": "results/raw/sourcefine_b0.5__s3.csv", "args": ["./flowsim", "source", "b=0.5", "T=1", "steps=1000", "reps=10000", "unit=1e+16", "seed=1003"], "seconds": 2.0}
+{"out": "results/raw/sourcefine_b0.5__s4.csv", "args": ["./flowsim", "source", "b=0.5", "T=1", "steps=1000", "reps=10000", "unit=1e+16", "seed=1004"], "seconds": 2.0}
+{"out": "results/raw/fifolong_k10_a1__s1.csv", "args": ["./flowsim", "mix", "N=10000", "k=10", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1001"], "seconds": 126.7}
+{"out": "results/raw/fifolong_k10_a1__s2.csv", "args": ["./flowsim", "mix", "N=10000", "k=10", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1002"], "seconds": 124.7}
+{"out": "results/raw/fifolong_k10_a1__s3.csv", "args": ["./flowsim", "mix", "N=10000", "k=10", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1003"], "seconds": 120.6}
+{"out": "results/raw/fifolong_k10_a1__s4.csv", "args": ["./flowsim", "mix", "N=10000", "k=10", "a=1", "theta=0.5", "tau=3000", "reps=1", "rules=fifo", "seed=1004"], "seconds": 122.7}

@@ -173,3 +173,9 @@ MIT, see `LICENSE`.
 ## Data for the flow measurements
 
 The tables and programs of "How value moves through the Bitcoin ledger" are in [flows/](flows/).
+
+## Simulations of the marking rules
+
+The folder [simulations](simulations/) has a study of how marked value spreads under first-in-first-out,
+last-in-first-out, proportional, largest-first and poison bookkeeping on synthetic transaction graphs: the
+definitions and proofs, the result tables, the figures and the C++ program. No chain data is used in it.

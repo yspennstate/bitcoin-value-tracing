@@ -1,0 +1,1 @@
+largest |marked total / initial - 1| over all conserving rules and runs: 0
