@@ -75,6 +75,12 @@ peaked at about 3.2 GB in a run to height 320,043. `--max-gb` sets a limit.
 | `srcmap.py`, `srcblock.py` | translate source numbers into block heights |
 | `origin_mix.py`, `subsidy_audit.py` | unspent value by the block that first mined it, checked against the subsidy schedule |
 
+## Checks for the note
+
+`note/checks.py` tests the statements of a note on these rules on random synthetic ledgers, with exact arithmetic and
+no third-party packages. `python note/checks.py` exits with code 0 when every check passes, and
+`python note/checks.py --table` prints the table of random ledgers.
+
 ## Tests
 
 ```
