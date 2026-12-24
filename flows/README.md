@@ -55,7 +55,7 @@ a run of 1,250 consecutive blocks, named by its last height.
 | `depth_coverage.csv` | Value of the large outputs made by transactions that spend a large output, against all large outputs |
 | `depth_second_program_754999.csv` | Shortest-path and longest-path shares from a second program |
 
-A transaction is self-paying when one of its outputs goes to an address that one of its inputs spends from. The flag
+A transaction is self-paying when one of its outputs goes to an address that one of its large inputs was spent from. The flag
 is computed while the blocks are read; only the sums appear here.
 
 ### Reach (Section 6)
