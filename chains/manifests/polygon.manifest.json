@@ -1,0 +1,17 @@
+{
+ "chain": "polygon",
+ "source": "https://polygon-bor-rpc.publicnode.com",
+ "method": "eth_getLogs Transfer",
+ "tokens": [
+  "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+  "0xc2132d05d31c914a87c6611c10748aeb04b58e8f"
+ ],
+ "first_block": 99557272,
+ "last_block": 99614871,
+ "first_time": 1798041434,
+ "last_time": 1798127835,
+ "requests": 2880,
+ "rows": 1165854,
+ "stopped_early": null,
+ "sha256": "9964be2f5c3b554094279a7bfc92f5f0530c1dd74dd6d8dafe50b462bf03ea7e"
+}

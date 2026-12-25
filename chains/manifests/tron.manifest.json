@@ -1,0 +1,16 @@
+{
+ "chain": "tron",
+ "source": "https://tron-evm-rpc.publicnode.com",
+ "method": "eth_getLogs Transfer",
+ "tokens": [
+  "0xa614f803b6fd780986a42c78ec9c7f77e6ded13c"
+ ],
+ "first_block": 89058786,
+ "last_block": 89145167,
+ "first_time": 1797851262,
+ "last_time": 1798110495,
+ "requests": 4320,
+ "rows": 7461759,
+ "stopped_early": null,
+ "sha256": "57f621c1cd7b694932ef270b84cd962d733c8aff5e324d1cde9ac809d400630c"
+}

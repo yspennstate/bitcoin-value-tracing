@@ -1,0 +1,17 @@
+{
+ "chain": "avalanche",
+ "source": "https://avalanche-c-chain-rpc.publicnode.com",
+ "method": "eth_getLogs Transfer",
+ "tokens": [
+  "0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7",
+  "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e"
+ ],
+ "first_block": 103890230,
+ "last_block": 103988410,
+ "first_time": 1798031408,
+ "last_time": 1798127888,
+ "requests": 4910,
+ "rows": 91422,
+ "stopped_early": null,
+ "sha256": "e3932a12ffae080f71ec1cdcf1a0ab7ff724fb10ed118953f3943229729183bd"
+}

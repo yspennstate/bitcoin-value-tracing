@@ -172,6 +172,13 @@ Limits:
   compared row by row; for the other rows only the total was compared.
 - The programs that built this table are not included here.
 
+## Other chains
+
+The folder [chains](chains) has a simulation study of how well marking rules follow stolen funds on
+account ledgers, and totals on how far and how fast value moves on Ethereum, BNB Chain, the XRP Ledger,
+Arbitrum, Base, Tron and other chains, including across three bridge protocols. It has its own
+[README](chains/README.md).
+
 ## Licence
 
 MIT, see `LICENSE`.
