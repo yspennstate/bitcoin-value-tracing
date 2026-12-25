@@ -295,15 +295,15 @@ Receipts are drawn as above, with smallest amounts of 100 LTC, 100,000 DOGE,
 50 BCH, 500 DASH, 50 ZEC, 10,000 TON, 1,000 APT and 10,000 HASH. They come from
 the first day for the five coins, Aptos and Provenance, from the first quarter
 of the day's transactions for TON, and from the first quarter of the window for
-Polygon and Avalanche, about six hours. On Polygon, Avalanche, Aptos and Provenance the sender of a transaction is the payer of its
-first followed transfer; on TON it is the wallet that received the outside
-message, or that payer where there is none.
+Polygon and Avalanche, about six hours. On Polygon, Avalanche, Aptos and
+Provenance the sender of a transaction is the payer of its first followed
+transfer; on TON it is the wallet that received the outside message, or that
+payer where there is none. The nodes used are
+polygon-bor-rpc.publicnode.com and avalanche-c-chain-rpc.publicnode.com.
 
 The five coins are read from the daily dumps that Blockchair publishes. The
 download page states no licence, so only counts and totals computed from those
-files are kept here. The nodes used are
-polygon-bor-rpc.publicnode.com and
-avalanche-c-chain-rpc.publicnode.com. On the five coins the change rule,
+files are kept here. On the five coins the change rule,
 the hub limit and the fee are treated as on Bitcoin. Some rows are listed more
 than once in the daily files; one row is kept for each output and each spend.
 On 3 and 4 December the Dash files hold about 20 million outputs of 546 duffs
