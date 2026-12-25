@@ -29,8 +29,9 @@ The set has no Tron or Solana. Tron is taken from a public node, which keeps onl
 recent history. We found no free source of Solana history large enough for this
 measurement, so Solana is not covered. No copy of the data is kept in this
 repository; the files in `results/` hold totals only, and `manifests/` lists
-every file read: with size, ETag and row count for the AWS set, and with the
-block range for the public nodes. The listed files with a known size come to about 216 GB as published, of
+every file read: with size, ETag and row count for the AWS set, with address,
+size and sha256 for the daily dumps, and with the block range for the public
+nodes. The listed files with a known size come to about 218 GB as published, of
 which the columnar ones are read only in the columns needed.
 
 Who sent a transaction is read from the transaction tables for Ethereum, BNB
@@ -279,29 +280,45 @@ Ethereum, Arbitrum and Base, three days, USDC.
 
 ### Further chains
 
-The same measurement on five more chains. The windows come from two kinds of
+The same measurement on ten more chains. The windows come from three kinds of
 source and are of different lengths.
 
 | chain | source | window | assets traced |
 |---|---|---|---|
+| Litecoin, Dogecoin, Bitcoin Cash, Dash, Zcash (transparent) | [Blockchair daily dumps](https://gz.blockchair.com/) | 7 days from 2026-12-01 | the coin |
 | Polygon, Avalanche | transfer logs from a public node | about one day from 2026-12-23 | USDC, USDT |
 | TON | AWS Public Blockchain Data | 1 day from 2026-12-01 | TON |
 | Provenance | AWS (SonarX) | 7 days from 2026-12-01 | HASH, USDC |
 | Aptos | AWS (SonarX) | 2 days from 2025-07-01 | APT |
 
-Receipts are drawn as above, with smallest amounts of 10,000 TON, 1,000 APT and
-10,000 HASH. They come from the first day for Aptos and Provenance, from the
-first quarter of the day's transactions for TON, and from the first quarter of
-the window for Polygon and Avalanche, about six hours. On Polygon, Avalanche,
-Aptos and Provenance the sender of a transaction is the payer of its first
-followed transfer; on TON it is the wallet that received the outside message, or
-that payer where there is none. The nodes used are
-polygon-bor-rpc.publicnode.com and avalanche-c-chain-rpc.publicnode.com.
+Receipts are drawn as above, with smallest amounts of 100 LTC, 100,000 DOGE,
+50 BCH, 500 DASH, 50 ZEC, 10,000 TON, 1,000 APT and 10,000 HASH. They come from
+the first day for the five coins, Aptos and Provenance, from the first quarter
+of the day's transactions for TON, and from the first quarter of the window for
+Polygon and Avalanche, about six hours. On Polygon, Avalanche, Aptos and Provenance the sender of a transaction is the payer of its
+first followed transfer; on TON it is the wallet that received the outside
+message, or that payer where there is none.
+
+The five coins are read from the daily dumps that Blockchair publishes. The
+download page states no licence, so only counts and totals computed from those
+files are kept here. The nodes used are
+polygon-bor-rpc.publicnode.com and
+avalanche-c-chain-rpc.publicnode.com. On the five coins the change rule,
+the hub limit and the fee are treated as on Bitcoin. Some rows are listed more
+than once in the daily files; one row is kept for each output and each spend.
+On 3 and 4 December the Dash files hold about 20 million outputs of 546 duffs
+(the smallest amount the network relays), made by some 7,000 transactions. They
+carry less than 0.01 per cent of the value of those days and are kept.
 
 Share of the traced value, in per cent, proportional rule.
 
 | receipts on | receipts | moved at least once | first move within 1 h | made 5 moves | at a hub at the end |
 |---|---|---|---|---|---|
+| Litecoin, LTC | 2,000 | 96 | 67 | 65 | 58 |
+| Dogecoin, DOGE | 963 | 78 | 31 | 18 | 42 |
+| Bitcoin Cash, BCH | 276 | 87 | 23 | 24 | 23 |
+| Zcash, ZEC | 463 | 82 | 36 | 25 | 31 |
+| Dash, DASH | 56 | 89 | 30 | 30 | 17 |
 | Polygon, USDC | 409 | 98 | 82 | 60 | 22 |
 | Polygon, USDT | 92 | 90 | 66 | 21 | 42 |
 | Avalanche, USDC | 116 | 93 | 72 | 11 | 0 |
@@ -311,6 +328,9 @@ Share of the traced value, in per cent, proportional rule.
 | Provenance, USDC | 108 | 87 | 27 | 54 | 0 |
 | Aptos, APT | 511 | 63 | 33 | 5 | 10 |
 
+- Litecoin moves furthest of all series read over a week: 65 per cent made five
+  moves, against 40 on Bitcoin. Of its inputs, 84 per cent spend outputs made
+  inside the window.
 - As on the first seven chains, the two rules agree on whether value moved
   (within 4 points). The widest gap further on is Avalanche USDT, where 39 per
   cent made five moves under the proportional rule and 56 under first in, first
@@ -372,7 +392,8 @@ bar than the same number over a week.
 - A second, separately written program reproduced the figures for Bitcoin, Tron,
   the XRP asset of the XRP Ledger, Polygon and Avalanche. The RLUSD rows, the
   10,000-counterparty limit on the XRP Ledger, Ethereum, BNB, Arbitrum, Base,
-  the other further chains, the one-day history and the three-day run across chains have not been recomputed
+  the other further chains (the five coins from Blockchair among them), the
+  one-day history and the three-day run across chains have not been recomputed
   that way.
 
 ## Reproducing
@@ -388,6 +409,8 @@ bar than the same number over a week.
     python3 -m realflow.rpclogs tron --hours 72 --out scratch/tron.parquet
     python3 run_real.py tron --file scratch/tron.parquet --no-rank
     python3 run_cross.py --first 2026-12-01 --days 3 --child-load
+    python3 -m realflow.blockchair litecoin dogecoin bitcoin-cash dash zcash --first 2026-12-01 --days 7 --out scratch/blockchair
+    python3 run_real.py litecoin --first 2026-12-01 --days 7 --file scratch/blockchair --name more
     python3 -m realflow.rpclogs polygon --hours 24 --out scratch/polygon.parquet
     python3 run_real.py polygon --file scratch/polygon.parquet --no-rank --name more
     python3 run_real.py polygon --file scratch/polygon.parquet --no-rank --seed-share 1.0 --name seedall

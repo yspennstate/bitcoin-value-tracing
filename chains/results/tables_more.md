@@ -4,6 +4,11 @@
 |---|---|---|---|---|---|---|
 | Polygon | 2026-12-23, 1 days | 1165854 | 583303 | 180444 | 48 | 1788 |
 | Avalanche | 2026-12-23, 1.12 days | 91422 | 64912 | 19683 | 2 | 458 |
+| Litecoin | 2026-12-01, 7 days | 2633051 | 1098893 | 1269687 | 96 | - |
+| Dogecoin | 2026-12-01, 7 days | 416689 | 173482 | 166694 | 29 | - |
+| Bitcoin Cash | 2026-12-01, 7 days | 450807 | 108755 | 145102 | 35 | - |
+| Dash | 2026-12-01, 7 days | 20536059 | 74828 | 183591 | 5 | - |
+| Zcash (transparent) | 2026-12-01, 7 days | 126136 | 65546 | 33061 | 15 | - |
 | TON | 2026-12-01, 1 days | 3482549 | 1093395 | 549630 | 109 | 22168 |
 | Provenance | 2026-12-01, 7 days | 165437 | 104339 | 354 | 0 | 0 |
 | Aptos | 2025-07-01, 2 days | 1179036 | 1153329 | 604403 | 51 | 1934 |
@@ -16,6 +21,11 @@
 | Polygon | USDT | 100000 | 92 | 92 |
 | Avalanche | USDC | 100000 | 116 | 116 |
 | Avalanche | USDT | 100000 | 29 | 29 |
+| Litecoin | LTC | 100 | 4412 | 2000 |
+| Dogecoin | DOGE | 100000 | 963 | 963 |
+| Bitcoin Cash | BCH | 50 | 276 | 276 |
+| Dash | DASH | 500 | 56 | 56 |
+| Zcash (transparent) | ZEC | 50 | 463 | 463 |
 | TON | TON | 10000 | 135 | 135 |
 | Provenance | HASH | 10000 | 30 | 30 |
 | Provenance | USDC | 100000 | 108 | 108 |
@@ -33,6 +43,16 @@
 | Avalanche | USDC | fifo | 95.5 ± 3.3 | 57.5 ± 8.1 | 38.9 ± 8.6 | 15.1 ± 5.4 | 4.4 ± 2.1 | 0.2 ± 0.1 |
 | Avalanche | USDT | proportional | 86.1 ± 15.7 | 70.3 ± 17.1 | 61.0 ± 16.4 | 38.9 ± 14.2 | 19.9 ± 11.9 | 1.8 ± 1.3 |
 | Avalanche | USDT | fifo | 90.1 ± 14.1 | 76.7 ± 16.9 | 70.7 ± 17.7 | 55.6 ± 18.2 | 31.5 ± 13.3 | 2.0 ± 1.9 |
+| Litecoin | LTC | proportional | 95.8 ± 0.9 | 83.9 ± 1.4 | 75.6 ± 1.5 | 65.1 ± 1.4 | 55.2 ± 1.3 | 47.5 ± 1.5 |
+| Litecoin | LTC | fifo | 95.9 ± 0.9 | 84.2 ± 1.4 | 75.9 ± 1.6 | 65.2 ± 1.4 | 55.2 ± 1.5 | 47.7 ± 1.6 |
+| Dogecoin | DOGE | proportional | 78.4 ± 2.6 | 45.9 ± 3.0 | 32.1 ± 2.4 | 17.6 ± 2.2 | 10.4 ± 1.9 | 7.3 ± 1.7 |
+| Dogecoin | DOGE | fifo | 79.0 ± 2.6 | 46.6 ± 3.1 | 32.7 ± 2.5 | 18.3 ± 2.3 | 10.8 ± 2.0 | 7.6 ± 1.9 |
+| Bitcoin Cash | BCH | proportional | 86.8 ± 3.6 | 61.3 ± 5.6 | 46.5 ± 5.2 | 23.6 ± 4.1 | 13.2 ± 2.8 | 7.4 ± 2.2 |
+| Bitcoin Cash | BCH | fifo | 87.3 ± 3.6 | 63.6 ± 6.3 | 47.6 ± 6.3 | 22.6 ± 4.4 | 11.0 ± 3.3 | 6.7 ± 2.2 |
+| Dash | DASH | proportional | 88.8 ± 9.5 | 75.7 ± 11.3 | 56.4 ± 11.2 | 29.9 ± 10.6 | 15.7 ± 8.3 | 7.6 ± 7.1 |
+| Dash | DASH | fifo | 89.0 ± 9.5 | 76.6 ± 11.5 | 56.5 ± 12.2 | 32.7 ± 12.8 | 18.5 ± 9.6 | 8.0 ± 7.1 |
+| Zcash (transparent) | ZEC | proportional | 81.9 ± 2.6 | 53.6 ± 4.3 | 38.7 ± 4.2 | 25.1 ± 3.1 | 11.4 ± 1.8 | 5.3 ± 1.0 |
+| Zcash (transparent) | ZEC | fifo | 81.7 ± 2.8 | 53.4 ± 4.2 | 39.3 ± 4.5 | 25.6 ± 4.1 | 13.8 ± 3.0 | 6.6 ± 2.2 |
 | TON | TON | proportional | 88.6 ± 5.4 | 58.4 ± 9.2 | 35.3 ± 9.2 | 19.8 ± 7.0 | 10.6 ± 5.1 | 4.3 ± 3.0 |
 | TON | TON | fifo | 90.2 ± 5.6 | 60.1 ± 9.7 | 41.7 ± 9.3 | 24.9 ± 10.0 | 11.4 ± 6.7 | 5.0 ± 4.4 |
 | Provenance | HASH | proportional | 46.7 ± 19.3 | 38.4 ± 17.8 | 24.0 ± 12.4 | 4.3 ± 3.7 | 0.1 ± 0.2 | 0.0 ± 0.0 |
@@ -54,6 +74,16 @@
 | Avalanche | USDC | fifo | 44.3 ± 6.3 | 70.2 ± 7.0 | 80.2 ± 6.8 | 93.9 ± 4.4 | 95.5 ± 3.3 | 95.5 ± 3.3 |
 | Avalanche | USDT | proportional | 43.1 ± 21.6 | 49.8 ± 19.4 | 70.4 ± 16.1 | 86.0 ± 15.7 | 86.1 ± 15.7 | 86.1 ± 15.7 |
 | Avalanche | USDT | fifo | 42.5 ± 21.8 | 45.8 ± 21.0 | 64.4 ± 19.1 | 90.0 ± 14.1 | 90.1 ± 14.1 | 90.1 ± 14.1 |
+| Litecoin | LTC | proportional | 38.7 ± 1.9 | 66.6 ± 1.8 | 82.0 ± 1.8 | 89.6 ± 1.3 | 94.0 ± 1.2 | 95.6 ± 0.9 |
+| Litecoin | LTC | fifo | 38.7 ± 1.9 | 66.6 ± 1.8 | 82.1 ± 1.8 | 89.5 ± 1.3 | 94.1 ± 1.2 | 95.7 ± 0.9 |
+| Dogecoin | DOGE | proportional | 12.8 ± 2.9 | 30.6 ± 3.2 | 55.6 ± 3.0 | 67.9 ± 2.7 | 73.7 ± 2.5 | 78.0 ± 2.6 |
+| Dogecoin | DOGE | fifo | 12.9 ± 2.9 | 30.6 ± 3.2 | 55.8 ± 3.0 | 68.3 ± 2.6 | 74.2 ± 2.5 | 78.5 ± 2.6 |
+| Bitcoin Cash | BCH | proportional | 7.6 ± 3.0 | 22.9 ± 4.6 | 51.4 ± 6.2 | 70.0 ± 5.9 | 78.9 ± 5.2 | 85.7 ± 4.2 |
+| Bitcoin Cash | BCH | fifo | 7.4 ± 3.1 | 22.9 ± 4.7 | 50.6 ± 6.3 | 69.7 ± 6.0 | 78.5 ± 5.4 | 86.2 ± 4.2 |
+| Dash | DASH | proportional | 14.6 ± 8.8 | 29.8 ± 11.0 | 42.7 ± 12.9 | 71.2 ± 11.5 | 85.5 ± 10.2 | 88.8 ± 9.5 |
+| Dash | DASH | fifo | 14.6 ± 8.8 | 29.8 ± 10.9 | 43.9 ± 13.1 | 72.7 ± 11.7 | 86.3 ± 10.6 | 89.0 ± 9.5 |
+| Zcash (transparent) | ZEC | proportional | 17.6 ± 4.0 | 36.4 ± 5.2 | 58.4 ± 4.4 | 71.5 ± 3.5 | 79.0 ± 3.2 | 81.9 ± 2.6 |
+| Zcash (transparent) | ZEC | fifo | 17.4 ± 4.0 | 36.4 ± 5.3 | 58.1 ± 4.3 | 71.1 ± 3.6 | 78.8 ± 3.2 | 81.7 ± 2.8 |
 | TON | TON | proportional | 29.3 ± 8.1 | 35.5 ± 8.2 | 54.3 ± 8.2 | 88.6 ± 5.4 | 88.6 ± 5.4 | 88.6 ± 5.4 |
 | TON | TON | fifo | 28.0 ± 8.3 | 34.2 ± 8.8 | 53.2 ± 8.0 | 90.2 ± 5.6 | 90.2 ± 5.6 | 90.2 ± 5.6 |
 | Provenance | HASH | proportional | 7.5 ± 11.4 | 12.5 ± 14.8 | 13.3 ± 14.7 | 18.8 ± 16.6 | 27.2 ± 18.6 | 46.4 ± 19.2 |
@@ -75,6 +105,16 @@
 | Avalanche | USDC | fifo | 4.5 ± 3.3 | 26.3 ± 5.7 | 0.0 ± 0.1 | 68.4 ± 6.5 | 0.8 ± 0.6 |
 | Avalanche | USDT | proportional | 13.9 ± 15.7 | 76.0 ± 15.3 | 7.0 ± 6.1 | 0.3 ± 0.2 | 2.8 ± 0.8 |
 | Avalanche | USDT | fifo | 9.9 ± 14.1 | 77.8 ± 14.4 | 11.8 ± 7.8 | 0.1 ± 0.1 | 0.5 ± 0.2 |
+| Litecoin | LTC | proportional | 4.1 ± 0.9 | 35.8 ± 1.4 | 58.0 ± 1.2 | 0.0 ± 0.0 | 2.0 ± 0.2 |
+| Litecoin | LTC | fifo | 4.1 ± 0.9 | 36.0 ± 1.4 | 59.9 ± 1.3 | 0.0 ± 0.0 | 0.1 ± 0.0 |
+| Dogecoin | DOGE | proportional | 21.6 ± 2.6 | 36.2 ± 3.0 | 42.0 ± 3.4 | 0.0 ± 0.0 | 0.2 ± 0.0 |
+| Dogecoin | DOGE | fifo | 21.0 ± 2.6 | 35.9 ± 2.9 | 43.0 ± 3.3 | 0.0 ± 0.0 | 0.0 ± 0.0 |
+| Bitcoin Cash | BCH | proportional | 13.2 ± 3.6 | 62.4 ± 4.9 | 23.3 ± 4.8 | 0.0 ± 0.0 | 1.1 ± 0.7 |
+| Bitcoin Cash | BCH | fifo | 12.7 ± 3.6 | 63.4 ± 5.7 | 23.9 ± 4.9 | 0.0 ± 0.0 | 0.0 ± 0.0 |
+| Dash | DASH | proportional | 11.2 ± 9.5 | 70.7 ± 11.4 | 17.2 ± 9.7 | 0.0 ± 0.0 | 0.8 ± 0.5 |
+| Dash | DASH | fifo | 11.0 ± 9.5 | 70.8 ± 11.6 | 18.2 ± 10.1 | 0.0 ± 0.0 | 0.0 ± 0.0 |
+| Zcash (transparent) | ZEC | proportional | 15.4 ± 2.8 | 48.5 ± 3.5 | 31.1 ± 3.5 | 4.6 ± 1.5 | 0.4 ± 0.0 |
+| Zcash (transparent) | ZEC | fifo | 15.6 ± 2.9 | 45.6 ± 3.6 | 33.9 ± 3.7 | 4.9 ± 1.6 | 0.0 ± 0.0 |
 | TON | TON | proportional | 11.4 ± 5.4 | 55.7 ± 9.5 | 32.5 ± 8.3 | 0.0 ± 0.0 | 0.5 ± 0.1 |
 | TON | TON | fifo | 9.8 ± 5.6 | 56.2 ± 10.4 | 34.0 ± 8.9 | 0.0 ± 0.0 | 0.1 ± 0.0 |
 | Provenance | HASH | proportional | 53.3 ± 19.3 | 43.6 ± 18.0 | 0.0 ± 0.0 | 0.0 ± 0.0 | 3.1 ± 1.6 |
@@ -96,6 +136,16 @@
 | Avalanche | USDC | fifo | 0.0 ± 0.0 | 0.0 ± 0.0 | 3.20 ± 0.70 |
 | Avalanche | USDT | proportional | 0.0 ± 0.0 | 0.4 ± 0.2 | 18.25 ± 4.31 |
 | Avalanche | USDT | fifo | 0.0 ± 0.0 | 0.1 ± 0.1 | 16.40 ± 4.66 |
+| Litecoin | LTC | proportional | 0.0 ± 0.0 | 0.0 ± 0.0 | 14.59 ± 0.65 |
+| Litecoin | LTC | fifo | 0.0 ± 0.0 | 0.0 ± 0.0 | 11.64 ± 0.83 |
+| Dogecoin | DOGE | proportional | 0.0 ± 0.0 | 0.0 ± 0.0 | 6.39 ± 0.73 |
+| Dogecoin | DOGE | fifo | 0.0 ± 0.0 | 0.0 ± 0.0 | 4.05 ± 0.89 |
+| Bitcoin Cash | BCH | proportional | 0.0 ± 0.0 | 0.0 ± 0.0 | 13.33 ± 2.62 |
+| Bitcoin Cash | BCH | fifo | 0.0 ± 0.0 | 0.0 ± 0.0 | 6.62 ± 1.36 |
+| Dash | DASH | proportional | 0.0 ± 0.0 | 0.0 ± 0.0 | 13.72 ± 4.08 |
+| Dash | DASH | fifo | 0.0 ± 0.0 | 0.0 ± 0.0 | 8.64 ± 4.32 |
+| Zcash (transparent) | ZEC | proportional | 0.0 ± 0.0 | 0.0 ± 0.0 | 6.24 ± 0.59 |
+| Zcash (transparent) | ZEC | fifo | 0.0 ± 0.0 | 0.0 ± 0.0 | 2.63 ± 0.58 |
 | TON | TON | proportional | 3.6 ± 3.6 | 6.3 ± 5.6 | 4.37 ± 1.54 |
 | TON | TON | fifo | 3.2 ± 3.5 | 6.9 ± 5.9 | 3.18 ± 1.18 |
 | Provenance | HASH | proportional | 0.0 ± 0.0 | 0.0 ± 0.0 | 6.03 ± 2.60 |
@@ -137,6 +187,36 @@
 | Avalanche | USDT | fifo | base case | 90.1 ± 14.1 | 55.6 ± 18.2 | 11.8 ± 7.8 |
 | Avalanche | USDT | fifo | hub at 100 | 89.9 ± 14.4 | 10.0 ± 14.4 | 70.1 ± 21.7 |
 | Avalanche | USDT | fifo | hub at 10000 | 82.8 ± 17.0 | 52.8 ± 17.8 | 0.0 ± 0.0 |
+| Litecoin | LTC | proportional | base case | 95.8 ± 0.9 | 65.1 ± 1.4 | 58.0 ± 1.2 |
+| Litecoin | LTC | proportional | hub at 100 | 96.3 ± 0.8 | 65.7 ± 2.2 | 66.6 ± 1.8 |
+| Litecoin | LTC | proportional | hub at 10000 | 95.8 ± 0.8 | 79.1 ± 1.6 | 4.6 ± 0.6 |
+| Litecoin | LTC | fifo | base case | 95.9 ± 0.9 | 65.2 ± 1.4 | 59.9 ± 1.3 |
+| Litecoin | LTC | fifo | hub at 100 | 96.2 ± 0.8 | 65.6 ± 2.3 | 67.1 ± 1.9 |
+| Litecoin | LTC | fifo | hub at 10000 | 95.8 ± 0.8 | 79.2 ± 1.8 | 6.2 ± 0.6 |
+| Dogecoin | DOGE | proportional | base case | 78.4 ± 2.6 | 17.6 ± 2.2 | 42.0 ± 3.4 |
+| Dogecoin | DOGE | proportional | hub at 100 | 75.4 ± 5.1 | 15.6 ± 2.2 | 51.5 ± 4.2 |
+| Dogecoin | DOGE | proportional | hub at 10000 | 80.3 ± 2.7 | 41.7 ± 3.0 | 0.0 ± 0.0 |
+| Dogecoin | DOGE | fifo | base case | 79.0 ± 2.6 | 18.3 ± 2.3 | 43.0 ± 3.3 |
+| Dogecoin | DOGE | fifo | hub at 100 | 76.1 ± 5.0 | 15.1 ± 2.3 | 53.1 ± 4.2 |
+| Dogecoin | DOGE | fifo | hub at 10000 | 80.7 ± 2.9 | 43.2 ± 2.9 | 0.0 ± 0.0 |
+| Bitcoin Cash | BCH | proportional | base case | 86.8 ± 3.6 | 23.6 ± 4.1 | 23.3 ± 4.8 |
+| Bitcoin Cash | BCH | proportional | hub at 100 | 85.0 ± 6.3 | 22.6 ± 6.3 | 36.2 ± 6.8 |
+| Bitcoin Cash | BCH | proportional | hub at 10000 | 86.8 ± 4.5 | 25.5 ± 2.8 | 0.0 ± 0.0 |
+| Bitcoin Cash | BCH | fifo | base case | 87.3 ± 3.6 | 22.6 ± 4.4 | 23.9 ± 4.9 |
+| Bitcoin Cash | BCH | fifo | hub at 100 | 85.1 ± 6.4 | 22.2 ± 6.7 | 34.6 ± 6.6 |
+| Bitcoin Cash | BCH | fifo | hub at 10000 | 87.8 ± 4.5 | 31.0 ± 3.0 | 0.0 ± 0.0 |
+| Dash | DASH | proportional | base case | 88.8 ± 9.5 | 29.9 ± 10.6 | 17.2 ± 9.7 |
+| Dash | DASH | proportional | hub at 100 | 88.0 ± 9.8 | 18.9 ± 12.7 | 42.2 ± 14.8 |
+| Dash | DASH | proportional | hub at 10000 | 90.0 ± 8.6 | 39.9 ± 8.2 | 0.0 ± 0.0 |
+| Dash | DASH | fifo | base case | 89.0 ± 9.5 | 32.7 ± 12.8 | 18.2 ± 10.1 |
+| Dash | DASH | fifo | hub at 100 | 88.3 ± 9.8 | 19.5 ± 13.4 | 43.4 ± 14.7 |
+| Dash | DASH | fifo | hub at 10000 | 90.3 ± 8.7 | 43.1 ± 9.9 | 0.0 ± 0.0 |
+| Zcash (transparent) | ZEC | proportional | base case | 81.9 ± 2.6 | 25.1 ± 3.1 | 31.1 ± 3.5 |
+| Zcash (transparent) | ZEC | proportional | hub at 100 | 75.6 ± 5.6 | 5.1 ± 2.5 | 53.7 ± 6.5 |
+| Zcash (transparent) | ZEC | proportional | hub at 10000 | 82.9 ± 3.8 | 37.6 ± 2.2 | 0.0 ± 0.0 |
+| Zcash (transparent) | ZEC | fifo | base case | 81.7 ± 2.8 | 25.6 ± 4.1 | 33.9 ± 3.7 |
+| Zcash (transparent) | ZEC | fifo | hub at 100 | 75.5 ± 5.5 | 7.6 ± 3.8 | 53.0 ± 6.3 |
+| Zcash (transparent) | ZEC | fifo | hub at 10000 | 82.8 ± 3.9 | 39.2 ± 2.4 | 0.0 ± 0.0 |
 | TON | TON | proportional | base case | 88.6 ± 5.4 | 19.8 ± 7.0 | 32.5 ± 8.3 |
 | TON | TON | proportional | larger opening balances | 44.2 ± 2.8 | 0.2 ± 0.1 | 11.4 ± 3.7 |
 | TON | TON | proportional | hub at 100 | 88.3 ± 6.1 | 10.4 ± 4.2 | 56.8 ± 10.0 |

@@ -1,0 +1,78 @@
+{
+ "chain": "bitcoin-cash",
+ "first_day": "2026-12-01",
+ "days": 7,
+ "files": [
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/outputs/blockchair_bitcoin-cash_outputs_20261201.tsv.gz",
+   "bytes": 3772126,
+   "sha256": "f758f6c2baf45c1dea7e3045feb10b2df958806110ef19e370ac68564ac322d5"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/inputs/blockchair_bitcoin-cash_inputs_20261201.tsv.gz",
+   "bytes": 11928253,
+   "sha256": "3cbc20a5a377990c751f330cd186b47444934b592c545058110fd984084ae912"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/outputs/blockchair_bitcoin-cash_outputs_20261202.tsv.gz",
+   "bytes": 3656172,
+   "sha256": "c1164222d8ce6bdf9ef9c119b1004a3b67cba12a7d899ac02e6a3ed3c0c6a729"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/inputs/blockchair_bitcoin-cash_inputs_20261202.tsv.gz",
+   "bytes": 12496163,
+   "sha256": "2116a240ab35eb868f77c4e496941bbfd182cd6fde170aed2ab0c7c3d4daa843"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/outputs/blockchair_bitcoin-cash_outputs_20261203.tsv.gz",
+   "bytes": 3891145,
+   "sha256": "bb814b5900b8b5839494e837cd4c45c45729d71aa702cc6fabc8025685af0d3a"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/inputs/blockchair_bitcoin-cash_inputs_20261203.tsv.gz",
+   "bytes": 13207515,
+   "sha256": "b7c05ade226eea15ceb69e6d7f3dd72cd22815b68f708b0594395a3e2f540bd3"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/outputs/blockchair_bitcoin-cash_outputs_20261204.tsv.gz",
+   "bytes": 3828777,
+   "sha256": "7a68f65887e86a8c5d47318f2966a8a2e0f9afa6d986c217965b244ea7988744"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/inputs/blockchair_bitcoin-cash_inputs_20261204.tsv.gz",
+   "bytes": 12341753,
+   "sha256": "e305ffc9f3be6db800266d75d522f10f03e3e08dd908c3b883b28f8123bfac7e"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/outputs/blockchair_bitcoin-cash_outputs_20261205.tsv.gz",
+   "bytes": 3797334,
+   "sha256": "77a05c7895f528750f6c0475f07bcb9495b783e90028c9dc89ac4cc4fe05bcfb"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/inputs/blockchair_bitcoin-cash_inputs_20261205.tsv.gz",
+   "bytes": 12900098,
+   "sha256": "3b3b7a33c95e067b2e487340db6cda61eade69908cae8a01356b422ee58c57f6"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/outputs/blockchair_bitcoin-cash_outputs_20261206.tsv.gz",
+   "bytes": 2812383,
+   "sha256": "d2fc1db9d411949ce022bdb7ef55f4040472006c17440677da48ab8e93756720"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/inputs/blockchair_bitcoin-cash_inputs_20261206.tsv.gz",
+   "bytes": 10007774,
+   "sha256": "f330681498f127377bc951b8bc5a20f1001d08baf14f17c4652791029f329b9f"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/outputs/blockchair_bitcoin-cash_outputs_20261207.tsv.gz",
+   "bytes": 2974611,
+   "sha256": "4b7ed9e055c9505b74b91aecdeb8338bc09da6dfd6cb0b59b0c8d65c671210ee"
+  },
+  {
+   "url": "https://gz.blockchair.com/bitcoin-cash/inputs/blockchair_bitcoin-cash_inputs_20261207.tsv.gz",
+   "bytes": 10108540,
+   "sha256": "0f016d071709a39e57105c828d014028388daba2f554734a97d9a7c4fdb7cff8"
+  }
+ ],
+ "fetched": "2026-12-24"
+}

@@ -1,0 +1,78 @@
+{
+ "chain": "zcash",
+ "first_day": "2026-12-01",
+ "days": 7,
+ "files": [
+  {
+   "url": "https://gz.blockchair.com/zcash/outputs/blockchair_zcash_outputs_20261201.tsv.gz",
+   "bytes": 985560,
+   "sha256": "a1d4f4467005496de4e1a63cd55bfd7e9b8777149b805df63b63b319870db915"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/inputs/blockchair_zcash_inputs_20261201.tsv.gz",
+   "bytes": 5213424,
+   "sha256": "51f891cd2a3368d54ff0c9178c939e5728a7367e437aff8428e5118e1bffeb61"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/outputs/blockchair_zcash_outputs_20261202.tsv.gz",
+   "bytes": 885468,
+   "sha256": "b8ed759e82061d16eab37983c8277bbaeba8ddba503dcd3f99c449d18d9bfb76"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/inputs/blockchair_zcash_inputs_20261202.tsv.gz",
+   "bytes": 3668304,
+   "sha256": "f764ac6ebe97f7fddca74e993df365504402be26d52095b38da0885eef8a292e"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/outputs/blockchair_zcash_outputs_20261203.tsv.gz",
+   "bytes": 1409887,
+   "sha256": "0d0efaf02597851d5f25828a009cb5702450b694320cc40c615cd4af045e8b5b"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/inputs/blockchair_zcash_inputs_20261203.tsv.gz",
+   "bytes": 4078355,
+   "sha256": "ccb0bb3d89106229b2ae6a6a3f3c86ff78df6472d998b4f30425ec097d7f0167"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/outputs/blockchair_zcash_outputs_20261204.tsv.gz",
+   "bytes": 1403547,
+   "sha256": "bc505893bdc4c2d70a9bc998df20090cc30cd9683b812f90270442514f06c312"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/inputs/blockchair_zcash_inputs_20261204.tsv.gz",
+   "bytes": 9126479,
+   "sha256": "4f7c00272597638b03077e12cae571ec19b8e8cb96d010a06ff28cbda793e1e3"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/outputs/blockchair_zcash_outputs_20261205.tsv.gz",
+   "bytes": 1232945,
+   "sha256": "d5ea24bc6c4147bd03cc107341b9caa30e35eda1aea98d73881c6f9358418119"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/inputs/blockchair_zcash_inputs_20261205.tsv.gz",
+   "bytes": 4755017,
+   "sha256": "3e75f082bd7534d1ea9f4b70689fadab973eba330f0bdbb9cec6bd9f1e497143"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/outputs/blockchair_zcash_outputs_20261206.tsv.gz",
+   "bytes": 923717,
+   "sha256": "0b421184566dd75fefa8faad8908d47fa6a8cb5ddb55270e42a8ea05e99b3065"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/inputs/blockchair_zcash_inputs_20261206.tsv.gz",
+   "bytes": 2559570,
+   "sha256": "6d2b5bcad346fab3c05101d175d13d55c5fa9a9f6ac32a5dde0177c7ad096400"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/outputs/blockchair_zcash_outputs_20261207.tsv.gz",
+   "bytes": 1096488,
+   "sha256": "5114cfbb2aa4e61520d0ff9a789349a30626528add2945e9c69974cef3b35cc5"
+  },
+  {
+   "url": "https://gz.blockchair.com/zcash/inputs/blockchair_zcash_inputs_20261207.tsv.gz",
+   "bytes": 3223079,
+   "sha256": "77d9317f16948e5a0b4e1313f2c333edac2e12b95f4ed2f0d68b552e0d1f1c4a"
+  }
+ ],
+ "fetched": "2026-12-24"
+}

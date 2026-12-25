@@ -1,0 +1,78 @@
+{
+ "chain": "litecoin",
+ "first_day": "2026-12-01",
+ "days": 7,
+ "files": [
+  {
+   "url": "https://gz.blockchair.com/litecoin/outputs/blockchair_litecoin_outputs_20261201.tsv.gz",
+   "bytes": 29889176,
+   "sha256": "8a611122e160e300f8db685957d113d12b9222af9457b69daa36bab169acc827"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/inputs/blockchair_litecoin_inputs_20261201.tsv.gz",
+   "bytes": 92310159,
+   "sha256": "5b622a0f32632e901bffff78bd521d0412767aaea7301d94260cd5ca5969e602"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/outputs/blockchair_litecoin_outputs_20261202.tsv.gz",
+   "bytes": 29526855,
+   "sha256": "ed1693bd1ada13fafe27069dcdcef3ec72fda1a150aa707db734cbdf222f9289"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/inputs/blockchair_litecoin_inputs_20261202.tsv.gz",
+   "bytes": 90157752,
+   "sha256": "633ab4b7122560bf394125b1a5e57c00acf7cdeb6771c8b7f937ed64b8e5f12c"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/outputs/blockchair_litecoin_outputs_20261203.tsv.gz",
+   "bytes": 29574738,
+   "sha256": "0bf32de39a467e430953ace045fdd32d376e3d31bbb1bd13663c9400605a909a"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/inputs/blockchair_litecoin_inputs_20261203.tsv.gz",
+   "bytes": 88427743,
+   "sha256": "c90db05dee5bf32937665ea195b5ca48ac2f47ad304a722eb4beb2680f9ffd1b"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/outputs/blockchair_litecoin_outputs_20261204.tsv.gz",
+   "bytes": 30987671,
+   "sha256": "2da733ef7577676408f9ef1970ecf436c27d9f50db599381d19adf1ca9a49f4d"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/inputs/blockchair_litecoin_inputs_20261204.tsv.gz",
+   "bytes": 90906037,
+   "sha256": "94a7c97ed2b8dc385fee83a6d317d8bd6d31b73482d4b6a33ef96d7975fb7267"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/outputs/blockchair_litecoin_outputs_20261205.tsv.gz",
+   "bytes": 30171340,
+   "sha256": "196952c4eec9b591ee36781c178fd835ea403ea851d011ca03c7238aa47d4a15"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/inputs/blockchair_litecoin_inputs_20261205.tsv.gz",
+   "bytes": 89843105,
+   "sha256": "18c3c7a8f48f1b3d91b6bbe2037f61008ce3617f23fa644dd59852f95b33230d"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/outputs/blockchair_litecoin_outputs_20261206.tsv.gz",
+   "bytes": 28870095,
+   "sha256": "4a502b90567c3621c8abbbd781f21ec81010997bb5c5a32e1fdcade2ab84c19e"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/inputs/blockchair_litecoin_inputs_20261206.tsv.gz",
+   "bytes": 89596828,
+   "sha256": "9ea3fb74421b89088089f97ab98ab4a47f6006e881ed7c6eddd0c754363faa12"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/outputs/blockchair_litecoin_outputs_20261207.tsv.gz",
+   "bytes": 28957164,
+   "sha256": "4123825d464692dd92454fd44d1f11569c2b9347a388b14546e808d0b5fccc2a"
+  },
+  {
+   "url": "https://gz.blockchair.com/litecoin/inputs/blockchair_litecoin_inputs_20261207.tsv.gz",
+   "bytes": 128452222,
+   "sha256": "6c7d01dbc145b26073da7fc326d50cafe3106be9628c91e8e80dead622c0571f"
+  }
+ ],
+ "fetched": "2026-12-24"
+}

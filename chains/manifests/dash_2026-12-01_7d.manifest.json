@@ -1,0 +1,78 @@
+{
+ "chain": "dash",
+ "first_day": "2026-12-01",
+ "days": 7,
+ "files": [
+  {
+   "url": "https://gz.blockchair.com/dash/outputs/blockchair_dash_outputs_20261201.tsv.gz",
+   "bytes": 1918080,
+   "sha256": "9765153a52f49bf0df3e5ab1055b9d196dc0349b95cc5f4e87b1eec412d015cb"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/inputs/blockchair_dash_inputs_20261201.tsv.gz",
+   "bytes": 6241980,
+   "sha256": "90409ac990029ef7eec258449f629caa6ab2e857a1c37a115c6d09b851e80014"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/outputs/blockchair_dash_outputs_20261202.tsv.gz",
+   "bytes": 1902343,
+   "sha256": "6591debdcc24e5e5dd0397b4fea1eaf7777f5d07cd51e70a4090c2e76e7f3868"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/inputs/blockchair_dash_inputs_20261202.tsv.gz",
+   "bytes": 6316668,
+   "sha256": "ee75f2126d5e6ad0a75271c2413bc7570b18ad05a1f0f8a35eaa498f3533f9ef"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/outputs/blockchair_dash_outputs_20261203.tsv.gz",
+   "bytes": 22768820,
+   "sha256": "b25b1f6fbc6e4548aa8e615a139d098697e35912c3d8f066e0d50e88401e4cac"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/inputs/blockchair_dash_inputs_20261203.tsv.gz",
+   "bytes": 6793230,
+   "sha256": "f559d2f6b0042a47f2b92b88c32b0cf41bc665a1fe1b7c4e139e7fce86943db7"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/outputs/blockchair_dash_outputs_20261204.tsv.gz",
+   "bytes": 43782422,
+   "sha256": "15e0c9d4dd469fffa480c401d3a990f0f7b038f53e74e9462e79f7cc023b0ad9"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/inputs/blockchair_dash_inputs_20261204.tsv.gz",
+   "bytes": 12363829,
+   "sha256": "19084fe13c3fb963731632088f304884d7d7de1e3a64e120a8790e0139520e34"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/outputs/blockchair_dash_outputs_20261205.tsv.gz",
+   "bytes": 3314747,
+   "sha256": "ed4b51288fcd1d414b49a47a8e509fbde387ec2d2780746a69297ba561c83070"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/inputs/blockchair_dash_inputs_20261205.tsv.gz",
+   "bytes": 11477764,
+   "sha256": "81ecc2c1a662fa1c956cd58e43824c43e2392dfbb20a60669a7b2e53481ce26c"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/outputs/blockchair_dash_outputs_20261206.tsv.gz",
+   "bytes": 2577303,
+   "sha256": "2a54b117880caf612fa203b7c0fc3424fcfe2502d11514dabf4b0ca99441bd05"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/inputs/blockchair_dash_inputs_20261206.tsv.gz",
+   "bytes": 8683032,
+   "sha256": "23af5e3cc42c9e89cdee0131a2b2b234fba68606f7f1397b76fed71c0d38e6ec"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/outputs/blockchair_dash_outputs_20261207.tsv.gz",
+   "bytes": 2223980,
+   "sha256": "787d2b1ad15e849b6c4a7024a0389dab678b7d6fb38e28f49d44e21b494b2c6e"
+  },
+  {
+   "url": "https://gz.blockchair.com/dash/inputs/blockchair_dash_inputs_20261207.tsv.gz",
+   "bytes": 7553973,
+   "sha256": "8d82a50053fafc6565642a22218efb87fd6dcb87e1b7f2e6de0c00e44cee0914"
+  }
+ ],
+ "fetched": "2026-12-24"
+}

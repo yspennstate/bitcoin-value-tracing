@@ -1,0 +1,78 @@
+{
+ "chain": "dogecoin",
+ "first_day": "2026-12-01",
+ "days": 7,
+ "files": [
+  {
+   "url": "https://gz.blockchair.com/dogecoin/outputs/blockchair_dogecoin_outputs_20261201.tsv.gz",
+   "bytes": 4583424,
+   "sha256": "f1a9c1ef5cdd84b320db90e3aec917d54c6d85b7486592c253c5e4a11676a866"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/inputs/blockchair_dogecoin_inputs_20261201.tsv.gz",
+   "bytes": 30303334,
+   "sha256": "f7273561211bead84e8773b759b76227575372e47fa7ac8593eb03fd429153ce"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/outputs/blockchair_dogecoin_outputs_20261202.tsv.gz",
+   "bytes": 4204262,
+   "sha256": "70be7715ad53f7c4025127c5a08bd8be5e14912ef9402ee70f98efd75d921e77"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/inputs/blockchair_dogecoin_inputs_20261202.tsv.gz",
+   "bytes": 26305405,
+   "sha256": "2ac29eade12b122402dbd5de8516f38423c9892f45ab9975002589ce005e3d11"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/outputs/blockchair_dogecoin_outputs_20261203.tsv.gz",
+   "bytes": 4624296,
+   "sha256": "eecbfcaca95b47d528c6da876b37d3494fc442f2d47845fac0a22aa7a750318c"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/inputs/blockchair_dogecoin_inputs_20261203.tsv.gz",
+   "bytes": 28276718,
+   "sha256": "c06a7372dd57173a7fdacd74556d0bc20aeb904e8fdc0fe44f4193fb3157dd0c"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/outputs/blockchair_dogecoin_outputs_20261204.tsv.gz",
+   "bytes": 4713348,
+   "sha256": "1ac5633c155f704365770f3250754d4ed596d057e7ce3fee6e870f345bf3950a"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/inputs/blockchair_dogecoin_inputs_20261204.tsv.gz",
+   "bytes": 29915760,
+   "sha256": "6a55fd9797dba4a27b382d4ee6c92d600ef7026bf813956b3ada1594c01734cb"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/outputs/blockchair_dogecoin_outputs_20261205.tsv.gz",
+   "bytes": 5092714,
+   "sha256": "26874b2eceef3090b7807fb24a18ce70282ac703fbad21e67d6b73205e7c2a47"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/inputs/blockchair_dogecoin_inputs_20261205.tsv.gz",
+   "bytes": 28893644,
+   "sha256": "648f6e7ae4d5c080bace2ff59046968276db3705d6568a48592e9d0d00428602"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/outputs/blockchair_dogecoin_outputs_20261206.tsv.gz",
+   "bytes": 4368210,
+   "sha256": "884f2db61042b408cf53808f0b473eb2824a37d774ed69a7b1cdd4819c3fe057"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/inputs/blockchair_dogecoin_inputs_20261206.tsv.gz",
+   "bytes": 26424431,
+   "sha256": "179176face39c6032f13654f8d84ca1769391d281eced2de054df4c55f9b5e4c"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/outputs/blockchair_dogecoin_outputs_20261207.tsv.gz",
+   "bytes": 4411217,
+   "sha256": "e94cc7056fedae62f9199e77cb5aef83cb3975ded4ff367d3919af98d2dac3a4"
+  },
+  {
+   "url": "https://gz.blockchair.com/dogecoin/inputs/blockchair_dogecoin_inputs_20261207.tsv.gz",
+   "bytes": 25909206,
+   "sha256": "191d515a5fd1bf7a7f0f6b3e9a733b0a264c43d2cb9f63e23872bd62e5f5e39f"
+  }
+ ],
+ "fetched": "2026-12-24"
+}

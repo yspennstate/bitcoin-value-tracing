@@ -8,7 +8,7 @@ The repository has two parts.
    properties of the generator and the methods, not of any chain. Results are in
    [RESULTS.md](RESULTS.md).
 2. A measurement of how far and how fast value travels on public chains (Bitcoin,
-   Ethereum, BNB Chain, XRP Ledger, Arbitrum, Base, Tron and five further
+   Ethereum, BNB Chain, XRP Ledger, Arbitrum, Base, Tron and ten further
    chains), and across three bridge protocols
    that join Ethereum, Arbitrum and Base. It reports totals only. Nothing here
    identifies or describes a real address, owner or transaction. Results are in
@@ -123,7 +123,7 @@ tables are computed on other seeds.
 
 Needs numpy and pyarrow, and matplotlib for the figures. Most of the data is the
 [AWS Public Blockchain Data](https://registry.opendata.aws/aws-public-blockchain/)
-set, read in place without an account or a key; the logs for Tron, Polygon and Avalanche come from public nodes. Run it on a machine in the region of the data
+set, read in place without an account or a key; the logs for Tron, Polygon and Avalanche come from public nodes, and five coins from daily dumps. Run it on a machine in the region of the data
 (us-east-2): a week of Ethereum is several tens of gigabytes of network traffic
 and tens of gigabytes of memory.
 
@@ -132,12 +132,14 @@ and tens of gigabytes of memory.
     python3 run_cross.py --first 2026-12-01 --days 3
     python3 report_real.py --figures
 
-Token logs from a public node are fetched to a file first (`realflow.rpclogs`,
-recent hours only). `realflow.blockchair` reads the Blockchair daily dumps of
-unspent-output coins; check the publisher's terms before using them.
+Chains outside that set are fetched to a file first: token logs from a public
+node (`realflow.rpclogs`, recent hours only) and the daily dumps of five
+unspent-output coins (`realflow.blockchair`).
 
     python3 -m realflow.rpclogs polygon --hours 24 --out scratch/polygon.parquet
     python3 run_real.py polygon --file scratch/polygon.parquet --name more
+    python3 -m realflow.blockchair litecoin --first 2026-12-01 --days 7 --out scratch/blockchair
+    python3 run_real.py litecoin --file scratch/blockchair --first 2026-12-01 --days 7 --name more
     python3 report_real.py --more
 
 The full list of commands is at the end of [RESULTS_REAL.md](RESULTS_REAL.md).
